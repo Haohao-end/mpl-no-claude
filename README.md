@@ -1,29 +1,14 @@
-# MPL-inspired No Claude License
+# MPL No Claude
 
-File-level reciprocal software licensing, excluding Anthropic and parties acting on its behalf.
+Mozilla Public License file-level terms, excluding Anthropic, PBC from any right.
 
-## License
+License: [LICENSE](LICENSE) (LicenseRef-MPL-No-Claude)
 
-[LICENSE](LICENSE)
+Pick this one when changes to the files themselves should stay open.
 
-## Adoption
+## Apply it
 
-Copy LICENSE into your project and identify the actual rights
-holder and covered materials.
-
-Preserve third-party licenses, attribution and existing grants.
-
-Custom SPDX reference: `LicenseRef-mpl-no-claude`.
-
-This is an independent source-available license draft.
-It is not OSI-approved or an official standard license.
-Legal enforceability and compatibility require independent review.
-
-## Reference
-
-[Original license](https://www.mozilla.org/MPL/)
-
-The original license is a design reference only.
-This draft is not the original license and must not be
-used to relicense existing third-party material without
-the necessary permissions.
+1. Copy `LICENSE` into your repository and replace the copyright line.
+2. Keep third-party notices. This licence adds nothing to code you do not own.
+3. Source-available, not OSI-approved: the Open Source Definition forbids
+   restrictions aimed at specific parties.
